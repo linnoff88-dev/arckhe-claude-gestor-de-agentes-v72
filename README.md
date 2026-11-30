@@ -1,10 +1,10 @@
-# Claude como gestor de agentes — curso INEMA v7.2
+# Claude como gestor de agentes — curso ARCKHé AI v7.2
 
 Saia do chat: coordene uma equipe de agentes no Claude. Oito aulas curtas, abertas e gratuitas:
 sessões em segundo plano e agent view, a sessão gestora, Projects na nuvem, artifacts, custo e controle
 (`/skill-doctor`, `/usage`, `/advisor`, status line, mods) e o seu sistema de gestão.
 
-**Curso:** https://inematds.github.io/claude-gestor-de-agentes-v72/
+**Curso:** https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/
 
 | # | Aula | Página |
 |---|---|---|
@@ -17,7 +17,7 @@ sessões em segundo plano e agent view, a sessão gestora, Projects na nuvem, ar
 | 7 | Custo e controle | `aulas/custo/` |
 | 8 | Seu sistema de gestão de agentes | `aulas/sistema/` |
 
-Cada aula tem um explicavideo com o avatar do Nei (canal INEMA, lives7).
+Cada aula tem um explicavideo com o avatar do Nei (canal ARCKHé AI, lives7).
 
 ## O processo, do início ao fim
 
@@ -29,18 +29,18 @@ Legenda: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p` / sub
 4. 🤖 Imagens: capa e fotos de abertura pelo Codex (`codex exec`, image_gen na assinatura) → `assets/img/`.
 5. ⚙️ Portão: `python3 gerar.py && python3 validar.py --links && node ~/.claude/skills/formato-curso-v72/scripts/conferir-tela.cjs .`
 6. 🤖 Revisor independente (agente novo, persona do público) → corrigir → revisar de novo; notas em `~/projetos/wifi/scripts/revisor-nota.py`.
-7. ⚙️ Publicar: commit + `gh repo create inematds/claude-gestor-de-agentes-v72 --public --source . --push` + GitHub Pages da raiz.
+7. ⚙️ Publicar: commit + `gh repo create linnoff88-dev/claude-gestor-de-agentes-v72 --public --source . --push` + GitHub Pages da raiz.
 8. 🤖 Explicavideos: roteiro, visual e capa por aula (`~/projetos/output/claude-gestor-agentes-videos/cga-aN/`).
 9. ⚙️ Avatar no estúdio HeyGen + render: `tools/lote.sh cga-aN …` (longrun) → `entrega/cga-aN.mp4`.
-10. ⚙️ YouTube lives7 + bot v3 + inemaytbot: `tools/plano16.sh` (dry-run) → `tools/publica16.sh` (ou `tools/auto.sh`).
+10. ⚙️ YouTube lives7 + bot v3 + arckheytbot: `tools/plano16.sh` (dry-run) → `tools/publica16.sh` (ou `tools/auto.sh`).
 11. ⚙️ Vídeos no curso: release `video-v1.0.0` + `tools/embute.py` → `gerar.py` → push.
 12. ⚙️ Portal: skill `atualiza-portal` (curso em `courses.ts` + trilha Agentes Jarvis + enrichment) e vídeos em `videoUpdatesData`.
 13. 🧠 r7ex 9:16 da novidade: `~/projetos/r7ex/edicoes/2026-10-28-claude-gestor-agentes/` → `producao/producao.py --add` → fila do lives7.
-14. 🧠 Telegram INEMA.CCODE (skill `postar-telegram`) + MENU.
+14. 🧠 Telegram ARCKHé AI.CCODE (skill `postar-telegram`) + MENU.
 
-## Mais no INEMA.CLUB
-- [Ficha completa deste curso](https://www.inema.club/cursos/388-claude-como-gestor-de-agentes-saia-do-chat-e-coordene-uma-equipe-de-agentes/)
-- [Guia: como aprender inteligência artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+## Mais no ARCKHé AI
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/cursos/388-claude-como-gestor-de-agentes-saia-do-chat-e-coordene-uma-equipe-de-agentes/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/cursos/)
 
-Conteúdo aberto e gratuito · formato INEMA Learning v7.2 · INEMA.CLUB
+Conteúdo aberto e gratuito · formato ARCKHé AI Learning v7.2 · ARCKHé AI

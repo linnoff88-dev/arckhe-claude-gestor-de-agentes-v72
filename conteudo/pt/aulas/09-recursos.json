@@ -439,7 +439,7 @@
           ],
           "exemplo": {
             "rot": "Exemplo na agência da Ana",
-            "texto": "Ana abre o repositório inema-mods (link no fim da aula), clica em Code › Download ZIP, descompacta e roda claude plugin validate na pasta do mod escolhido. Só instala se a lista do que ele faz sozinho fizer sentido."
+            "texto": "Ana abre o repositório arckhe-mods (link no fim da aula), clica em Code › Download ZIP, descompacta e roda claude plugin validate na pasta do mod escolhido. Só instala se a lista do que ele faz sozinho fizer sentido."
           }
         }
       ]
@@ -595,8 +595,8 @@
           "icone": "lista"
         },
         {
-          "t": "inema-mods: 18 mods em português testados",
-          "href": "https://github.com/inematds/inema-mods",
+          "t": "arckhe-mods: 18 mods em português testados",
+          "href": "https://github.com/linnoff88-dev/arckhe-mods",
           "icone": "git"
         }
       ]
