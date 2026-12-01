@@ -1,4 +1,6 @@
-# Claude como gestor de agentes — curso ARCKHé AI v7.2
+[![arckhe-claude-gestor-de-agentes-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/)
+
+# Claude como gestor de agentes — curso ARCKHÉ AI v7.2
 
 Saia do chat: coordene uma equipe de agentes no Claude. Oito aulas curtas, abertas e gratuitas:
 sessões em segundo plano e agent view, a sessão gestora, Projects na nuvem, artifacts, custo e controle
@@ -17,7 +19,7 @@ sessões em segundo plano e agent view, a sessão gestora, Projects na nuvem, ar
 | 7 | Custo e controle | `aulas/custo/` |
 | 8 | Seu sistema de gestão de agentes | `aulas/sistema/` |
 
-Cada aula tem um explicavideo com o avatar do Nei (canal ARCKHé AI, lives7).
+Cada aula tem um explicavideo com o avatar do Nei (canal ARCKHÉ AI, lives7).
 
 ## O processo, do início ao fim
 
@@ -36,11 +38,11 @@ Legenda: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p` / sub
 11. ⚙️ Vídeos no curso: release `video-v1.0.0` + `tools/embute.py` → `gerar.py` → push.
 12. ⚙️ Portal: skill `atualiza-portal` (curso em `courses.ts` + trilha Agentes Jarvis + enrichment) e vídeos em `videoUpdatesData`.
 13. 🧠 r7ex 9:16 da novidade: `~/projetos/r7ex/edicoes/2026-10-28-claude-gestor-agentes/` → `producao/producao.py --add` → fila do lives7.
-14. 🧠 Telegram ARCKHé AI.CCODE (skill `postar-telegram`) + MENU.
+14. 🧠 Telegram ARCKHÉ AI.CCODE (skill `postar-telegram`) + MENU.
 
-## Mais no ARCKHé AI
+## Mais no ARCKHÉ AI
 - [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/cursos/388-claude-como-gestor-de-agentes-saia-do-chat-e-coordene-uma-equipe-de-agentes/)
 - [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/aprender-inteligencia-artificial/)
 - [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/cursos/)
 
-Conteúdo aberto e gratuito · formato ARCKHé AI Learning v7.2 · ARCKHé AI
+Conteúdo aberto e gratuito · formato ARCKHÉ AI Learning v7.2 · ARCKHÉ AI

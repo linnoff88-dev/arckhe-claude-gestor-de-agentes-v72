@@ -1,4 +1,4 @@
-/* ARCKHé AI Learning v7.2 — camada por cima do v71.js (não altera o comportamento dele) */
+/* ARCKHÉ AI Learning v7.2 — camada por cima do v71.js (não altera o comportamento dele) */
 (function () {
   /* sol/lua: atalho de um clique que usa os mesmos botões de tema do Aa (mesma gravação) */
   var tb = document.querySelector(".tema-btn");

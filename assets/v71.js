@@ -1,4 +1,4 @@
-/* ARCKHé AI Learning v7.1 — interações (sem dependências). Nenhum texto visível fica aqui: tudo vem do HTML. */
+/* ARCKHÉ AI Learning v7.1 — interações (sem dependências). Nenhum texto visível fica aqui: tudo vem do HTML. */
 (function () {
   "use strict";
   var CURSO = document.body.getAttribute("data-curso") || "curso";
@@ -56,7 +56,7 @@
   function tema(t) {
     if (t === "papel") document.documentElement.setAttribute("data-tema", "papel"); else document.documentElement.removeAttribute("data-tema");
     document.querySelectorAll("[data-tema]").forEach(function (b) { if (b.tagName === "BUTTON") b.setAttribute("aria-pressed", b.getAttribute("data-tema") === t ? "true" : "false"); });
-    var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", t === "papel" ? "#F7F3EA" : "#0c0c10");
+    var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", t === "papel" ? "#F7F3EA" : "#0a0a14");
   }
   tema(ler("tema", "escuro"));
   document.querySelectorAll("button[data-tema]").forEach(function (b) { b.addEventListener("click", function () { var t = b.getAttribute("data-tema"); tema(t); gravar("tema", t); }); });
@@ -353,7 +353,7 @@
     g.querySelector(".ger-baixa-ics").addEventListener("click", function () {
       if (!ultimo) return;
       var esc = function (t) { return t.replace(/[,;\\]/g, "\\$&"); };
-      var L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ARCKHé AI//" + D.curso + "//PT"];
+      var L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ARCKHÉ AI//" + D.curso + "//PT"];
       ultimo.cal.forEach(function (c, i) { L.push("BEGIN:VEVENT", "UID:" + ymd(c.ini) + "-" + i + "@arckhe", "DTSTAMP:" + ymd(new Date()) + "T000000Z", "DTSTART;VALUE=DATE:" + ymd(c.ini), "DTEND;VALUE=DATE:" + ymd(soma(c.fim, 1)), "SUMMARY:" + esc(D.curso + " · " + c.t), "DESCRIPTION:" + esc(c.d), "END:VEVENT"); });
       L.push("END:VCALENDAR");
       baixa("plano-" + (document.body.dataset.curso || "curso") + ".ics", "text/calendar", L.join("\r\n"));

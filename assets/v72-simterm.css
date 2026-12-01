@@ -20,10 +20,10 @@
 .simterm .st-barra{display:flex;align-items:center;gap:6px;padding:8px 12px;background:#18181d;border-bottom:1px solid #2c2c33;font:600 12.5px var(--sora);color:#a7a196}
 .simterm .st-barra i{width:10px;height:10px;border-radius:50%;background:#3a3a42}
 .simterm .st-barra span{margin-left:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.simterm .st-tela{margin:0;height:230px;overflow:auto;padding:12px 14px 4px;font:13.5px/1.55 var(--mono);color:#e9e9ee;white-space:pre-wrap;overflow-wrap:anywhere;background:none;border:0}
+.simterm .st-tela{margin:0;height:230px;overflow:auto;padding:12px 14px 4px;font:13.5px/1.55 var(--mono);color:#e8e6e0;white-space:pre-wrap;overflow-wrap:anywhere;background:none;border:0}
 .simterm .st-tela .st-cmd{color:#f3efe7}
 .simterm .st-tela .st-out{color:#a7d8b4}
-.simterm .st-linha{display:flex;gap:6px;align-items:center;padding:6px 14px 12px;font:13.5px var(--mono);color:#e9e9ee;min-width:0}
+.simterm .st-linha{display:flex;gap:6px;align-items:center;padding:6px 14px 12px;font:13.5px var(--mono);color:#e8e6e0;min-width:0}
 .simterm .st-prompt{flex:none;max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#6C67BD}
 .simterm .st-linha input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:#fff;font:16px var(--mono);caret-color:#6C67BD;padding:2px 0}
 .simterm .st-linha input::placeholder{color:#6b6b74;font-size:13px}

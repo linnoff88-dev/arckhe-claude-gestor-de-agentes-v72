@@ -1,4 +1,4 @@
-/* ARCKHé AI Learning v7.2 — direção "carckhetográfico editorial" (maquete H), camada sobre o v71.css.
+/* ARCKHÉ AI Learning v7.2 — direção "carckhetográfico editorial" (maquete H), camada sobre o v71.css.
    Proposta livre para teste: cores e fontes ainda serão validadas contra o arckhe-design. */
 :root{
   --bg:#1c1c1f;--bg2:#222226;--card:#26262b;--card2:#2a2a30;--line:#33333a;--line2:#3f3f47;--line3:#55555f;
@@ -261,8 +261,8 @@ a.es-aula:hover{color:var(--amb-t)}
 .idiomas{display:inline-flex;align-items:center;gap:0;margin-left:8px;border:1px solid var(--line2);border-radius:999px;padding:2px}
 .idiomas a{font:600 11.5px var(--inter);letter-spacing:.04em;color:var(--txt2);text-decoration:none;padding:5px 8px;border-radius:999px;line-height:1}
 .idiomas a:hover{color:var(--txt)}
-.idiomas a.on{background:var(--amb,#6C67BD);color:#0c0c10}
-html[data-tema="papel"] .idiomas a.on{background:#6C67BD;color:#0c0c10}
+.idiomas a.on{background:var(--amb,#6C67BD);color:#0a0a14}
+html[data-tema="papel"] .idiomas a.on{background:#6C67BD;color:#0a0a14}
 @media (max-width:560px){.idiomas{margin-left:4px}.idiomas a{padding:5px 6px;font-size:11px}}
 /* nome do curso encurta com reticências em vez de passar por baixo do seletor de idioma */
 .topo .esq{flex:1 1 auto}.topo .dir{flex:0 0 auto}
