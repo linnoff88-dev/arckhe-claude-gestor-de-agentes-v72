@@ -503,7 +503,7 @@ def cabeca(titulo, desc, prefixo, lang, canon, curso_id, pag="", extra_css=()):
 
 
 def topo(curso, aulas, ui, prefixo, atual=""):
-    """Menu do topo no padrão dos cursos ARCKHÉ AI (v2): curso | ARCKHÉ AI - PRO à esquerda; uma entrada por aula e Aa à direita."""
+    """Menu do topo no padrão dos cursos ARCKHÉ AI (v2): curso | ARCKHÉ AI à esquerda; uma entrada por aula e Aa à direita."""
     links = "".join(
         f'<a href="{prefixo}aulas/{a["slug"]}/index.html" class="tlink{" on" if a["slug"] == atual else ""}"'
         f'{" aria-current=\"page\"" if a["slug"] == atual else ""} title="{attr(a["titulo"])}">'
