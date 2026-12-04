@@ -41,8 +41,8 @@ Legenda: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p` / sub
 14. 🧠 Telegram ARCKHÉ AI.CCODE (skill `postar-telegram`) + MENU.
 
 ## Mais no ARCKHÉ AI
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/cursos/388-claude-como-gestor-de-agentes-saia-do-chat-e-coordene-uma-equipe-de-agentes/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/)
 
 Conteúdo aberto e gratuito · formato ARCKHÉ AI Learning v7.2 · ARCKHÉ AI
