@@ -1,4 +1,4 @@
-[![arckhe-claude-gestor-de-agentes-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/)
+[![arckhe-claude-gestor-de-agentes-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/guia/)
 
 # Claude como gestor de agentes — curso ARCKHÉ AI v7.2
 
@@ -6,7 +6,7 @@ Saia do chat: coordene uma equipe de agentes no Claude. Oito aulas curtas, abert
 sessões em segundo plano e agent view, a sessão gestora, Projects na nuvem, artifacts, custo e controle
 (`/skill-doctor`, `/usage`, `/advisor`, status line, mods) e o seu sistema de gestão.
 
-**Curso:** https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/
+**Curso:** https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/guia/
 
 | # | Aula | Página |
 |---|---|---|
@@ -41,8 +41,8 @@ Legenda: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p` / sub
 14. 🧠 Telegram ARCKHÉ AI.CCODE (skill `postar-telegram`) + MENU.
 
 ## Mais no ARCKHÉ AI
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/guia/)
 
 Conteúdo aberto e gratuito · formato ARCKHÉ AI Learning v7.2 · ARCKHÉ AI
